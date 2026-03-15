@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 80" width="340" height="80">
+  <defs>
+    <linearGradient id="topFace" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF7A35"/>
+      <stop offset="100%" stop-color="#E85D0C"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ── CUBE ICON (left) ── -->
+  <!-- Left face -->
+  <polygon points="10,34 38,48 38,72 10,58" fill="#1E1A16"/>
+  <!-- Right face -->
+  <polygon points="66,34 38,48 38,72 66,58" fill="#B54208"/>
+  <!-- Top face -->
+  <polygon points="38,10 66,34 38,48 10,34" fill="url(#topFace)"/>
+  <!-- Edge highlight -->
+  <polygon points="38,10 66,34 38,48 10,34" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="0.8"/>
+  <!-- Centre line -->
+  <line x1="38" y1="48" x2="38" y2="72" stroke="rgba(232,93,12,0.3)" stroke-width="0.6"/>
+
+  <!-- ── TEXT (right of cube) ── -->
+  <!-- "IDR" — large bold -->
+  <text
+    x="82" y="50"
+    font-family="'Helvetica Neue', Arial, sans-serif"
+    font-weight="800"
+    font-size="34"
+    letter-spacing="6"
+    fill="#0C0A08"
+  >IDR</text>
+
+  <!-- Divider line -->
+  <line x1="82" y1="57" x2="320" y2="57" stroke="#E0D8C8" stroke-width="0.8"/>
+
+  <!-- "INSTITUTE OF DIGITAL RISK" — small caps below -->
+  <text
+    x="82" y="70"
+    font-family="'Helvetica Neue', Arial, sans-serif"
+    font-weight="600"
+    font-size="9"
+    letter-spacing="3.2"
+    fill="#E85D0C"
+  >INSTITUTE OF DIGITAL RISK</text>
+</svg>
